@@ -1,0 +1,166 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Let'sGO - Visa, Immigration & Jobs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-blue-900 text-white py-6 shadow-md">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+      <h1 class="text-2xl font-bold">Let'sGO</h1>
+      <nav class="mt-4 md:mt-0">
+        <a href="#home" class="mx-3 hover:text-yellow-400">Home</a>
+        <a href="#services" class="mx-3 hover:text-yellow-400">Services</a>
+        <a href="#jobs" class="mx-3 hover:text-yellow-400">Jobs</a>
+        <a href="#stats" class="mx-3 hover:text-yellow-400">Stats</a>
+        <a href="#reviews" class="mx-3 hover:text-yellow-400">Reviews</a>
+        <a href="#contact" class="mx-3 hover:text-yellow-400">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="bg-cover bg-center h-[400px] flex items-center justify-center" style="background-image: url('https://images.unsplash.com/photo-1521791055366-0d553872125f');">
+    <div class="bg-black bg-opacity-50 text-center p-6 rounded-lg">
+      <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Let'sGO - Your Global Partner</h2>
+      <p class="text-gray-200 text-lg">Visa, Immigration, Stamping & Job Services with trust and excellence.</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-16">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-10">Our Services</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition">
+          <h3 class="text-xl font-semibold text-blue-700 mb-3">Gulf Visa Service</h3>
+          <p class="text-gray-600">Quick and hassle-free Gulf visa processing with expert support at every step.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition">
+          <h3 class="text-xl font-semibold text-blue-700 mb-3">Immigration Service</h3>
+          <p class="text-gray-600">Comprehensive guidance and assistance for immigration procedures worldwide.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition">
+          <h3 class="text-xl font-semibold text-blue-700 mb-3">Stamping Service</h3>
+          <p class="text-gray-600">Document stamping and attestation handled with speed and reliability.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Job Section -->
+  <section id="jobs" class="py-16 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-10">Job Openings</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <div class="bg-white rounded-2xl shadow-lg p-6 text-left">
+          <h3 class="text-xl font-semibold text-green-700 mb-2">Construction Workers - Dubai</h3>
+          <p class="text-gray-600 mb-2">Salary: AED 2000 + Accommodation</p>
+          <p class="text-gray-600 mb-4">Requirements: Age 21-40, passport valid for 2 years.</p>
+          <button onclick="document.getElementById('applyForm').classList.remove('hidden')" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700">Apply Now</button>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg p-6 text-left">
+          <h3 class="text-xl font-semibold text-green-700 mb-2">Drivers - Saudi Arabia</h3>
+          <p class="text-gray-600 mb-2">Salary: SAR 2500 + Food</p>
+          <p class="text-gray-600 mb-4">Requirements: Valid driving license, 2+ years experience.</p>
+          <button onclick="document.getElementById('applyForm').classList.remove('hidden')" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700">Apply Now</button>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg p-6 text-left">
+          <h3 class="text-xl font-semibold text-green-700 mb-2">Hotel Staff - Qatar</h3>
+          <p class="text-gray-600 mb-2">Salary: QAR 1800 + Food + Accommodation</p>
+          <p class="text-gray-600 mb-4">Requirements: Basic English, hospitality experience preferred.</p>
+          <button onclick="document.getElementById('applyForm').classList.remove('hidden')" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700">Apply Now</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section id="stats" class="py-16 bg-blue-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 text-center grid md:grid-cols-3 gap-8">
+      <div>
+        <h3 class="text-4xl font-bold">5000+</h3>
+        <p class="mt-2">Employees Placed Successfully</p>
+      </div>
+      <div>
+        <h3 class="text-4xl font-bold">10+</h3>
+        <p class="mt-2">Years of Experience</p>
+      </div>
+      <div>
+        <h3 class="text-4xl font-bold">20+</h3>
+        <p class="mt-2">Gulf Countries Covered</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="py-16">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-10">What Our Clients Say</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <div class="bg-white shadow-lg rounded-xl p-6">
+          <p class="italic">"Let'sGO helped me get my Dubai job within 2 weeks. Very professional and trustworthy!"</p>
+          <h4 class="mt-4 font-semibold text-blue-700">- Ahmed Khan</h4>
+        </div>
+
+        <div class="bg-white shadow-lg rounded-xl p-6">
+          <p class="italic">"Excellent service for visa and stamping. They guided me at every step."</p>
+          <h4 class="mt-4 font-semibold text-blue-700">- Priya Sharma</h4>
+        </div>
+
+        <div class="bg-white shadow-lg rounded-xl p-6">
+          <p class="italic">"I got my hotel staff job in Qatar smoothly through Let'sGO. Highly recommended."</p>
+          <h4 class="mt-4 font-semibold text-blue-700">- Joseph Mathew</h4>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 bg-blue-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+      <p class="mb-3">📧 Email: jobs@letsgo.com</p>
+      <p class="mb-3">📞 Phone: +91 9876543210</p>
+      <p>📍 Address: New Delhi, India</p>
+    </div>
+  </section>
+
+  <!-- Application Form (Popup) -->
+  <div id="applyForm" class="hidden fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center z-50">
+    <div class="bg-white rounded-lg shadow-lg p-8 w-96 text-center relative">
+      <button onclick="document.getElementById('applyForm').classList.add('hidden')" class="absolute top-2 right-2 text-gray-500">✖</button>
+      <h3 class="text-2xl font-bold mb-4 text-blue-700">Apply for Job</h3>
+      <form class="space-y-4">
+        <input type="text" placeholder="Full Name" class="w-full border rounded-lg p-2">
+        <input type="email" placeholder="Email" class="w-full border rounded-lg p-2">
+        <input type="tel" placeholder="Phone Number" class="w-full border rounded-lg p-2">
+        <textarea placeholder="Message / Job Preference" class="w-full border rounded-lg p-2"></textarea>
+        <button type="submit" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 w-full">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-blue-950 text-gray-300 text-center py-4">
+    <p>&copy; 2025 Let'sGO. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+```
